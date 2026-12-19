@@ -1,0 +1,10 @@
+[Unit]
+Description=NowPlaying OBS Overlay Server
+After=graphical-session.target dbus.service
+[Service]
+Type=simple
+ExecStart=%h/project/nowplaying/target/release/nowplaying
+Restart=always
+RestartSec=2
+[Install]
+WantedBy=default.target
