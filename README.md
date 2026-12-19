@@ -1,4 +1,6 @@
 # nowplaying
+![nowplaying preview](assets/preview.png)
+
 
 Лёгкий локальный оверлей **«Что сейчас играет»** для OBS Studio на **Rust** + **MPRIS (`playerctl`)**. Без Python и без вмешательства в PipeWire/PulseAudio.
 
